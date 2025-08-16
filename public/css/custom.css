@@ -1,0 +1,23 @@
+/*! TokenLite - ICO Token Sale Dashboard by Softnio | @version v1.8.0 */
+/*! ## WRITE YOUR OWN SYTLE AFTER FROM ADMIN PANEL */
+/* Custom Color Overrides */
+
+
+:root {
+    --primary-color: #959581;
+    --primary-hover: #808069;
+    --primary-border: #959581;
+    --primary-shadow: 0 4px 8px rgba(149, 149, 129, 0.3);
+}
+a, .btn-primary, .bg-primary {
+    background-color: #959581;
+    border-color: #959581;
+}
+a:hover, .btn-primary:hover {
+    background-color: #808069;
+    border-color: #808069;
+}
+.text-primary {
+    color: #959581;
+}
+
